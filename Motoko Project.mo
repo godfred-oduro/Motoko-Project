@@ -9,7 +9,7 @@ persistent actor project1 {
     transient let number : Nat = 5;
     Debug.print(greeting);
     Debug.print(debug_show(number));
-
+//Details
     type StudentDetails = {
         id : Nat;
         name : Text;
